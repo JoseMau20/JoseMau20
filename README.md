@@ -89,11 +89,11 @@ Selección de proyectos publicados con GitHub Pages desde [`JoseMau20/HTML`](htt
 
 **Lenguajes**
 
-![Lenguajes](https://skillicons.dev/icons?i=js,cs,c,cpp,kotlin&theme=dark)
+![Lenguajes](https://skillicons.dev/icons?i=nodejs,cs,c,cpp,kotlin&theme=dark,php)
 
 **Web, Backend & Bases de Datos**
 
-![Web y Datos](https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express,mysql,sqlite&theme=dark,php)
+![Web y Datos](https://skillicons.dev/icons?i=html,css,bootstrap,js,express,mysql,sqlite&theme=dark)
 
 **Herramientas, Tiempo Real & Despliegue**
 

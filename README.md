@@ -8,17 +8,17 @@
 
 ---
 
-### 👋 Sobre mí
+### Sobre mí
 
-Soy **José Enríquez**, desarrollador web enfocado en construir y desplegar aplicaciones reales: plataformas institucionales, menús digitales, rastreo en tiempo real con mapas y prototipos con **IA local**.
+Soy **José Enríquez**, desarrollador de software enfocado en construir y desplegar aplicaciones reales: plataformas institucionales, menús digitales, rastreo en tiempo real con mapas y prototipos con **IA local**.
 
-- Trabajo principalmente con **JavaScript**, **C#**, **HTML5**, **CSS3**, **Node.js**, **Express** y bases de datos relacionales (**MySQL / MariaDB**).
-- Experiencia integrando mapas interactivos con **Leaflet** y comunicación en tiempo real con **Socket.IO**.
-- Actualmente estoy aprendiendo **TypeScript**, **React**, **Next.js**, **Firebase** y **GitHub Actions**.
+- Trabajo principalmente con **JavaScript**, **C#**, **C / C++**, **Kotlin**, **Node.js**, **Express** y bases de datos relacionales (**MySQL**, **MariaDB** y **SQLite**).
+- Experiencia integrando mapas interactivos (**Leaflet**) y comunicación en tiempo real (**Socket.IO**).
+- Actualmente aprendiendo **TypeScript**, **React**, **Next.js**, **Firebase** y **GitHub Actions**.
 
 ---
 
-###  Proyectos Destacados
+### 🚀 Proyectos Destacados
 
 <table>
   <tr>
@@ -87,9 +87,13 @@ Selección de proyectos publicados con GitHub Pages desde [`JoseMau20/HTML`](htt
 
 <div align="center">
 
-**Stack Principal**
+**Lenguajes**
 
-![Stack Principal](https://skillicons.dev/icons?i=html,css,js,cs,bootstrap,nodejs,express,mysql&theme=dark)
+![Lenguajes](https://skillicons.dev/icons?i=js,cs,c,cpp,kotlin&theme=dark)
+
+**Web, Backend & Bases de Datos**
+
+![Web y Datos](https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express,mysql,sqlite&theme=dark)
 
 **Herramientas, Tiempo Real & Despliegue**
 

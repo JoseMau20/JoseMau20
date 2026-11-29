@@ -13,12 +13,12 @@
 Soy **José Enríquez**, desarrollador de software enfocado en construir y desplegar aplicaciones reales: plataformas institucionales, menús digitales, rastreo en tiempo real con mapas y prototipos con **IA local**.
 
 - Trabajo principalmente con **JavaScript**, **C#**, **C / C++**, **Kotlin**, **Node.js**, **Express** y bases de datos relacionales (**MySQL**, **MariaDB** y **SQLite**).
-- Experiencia integrando mapas interactivos (**Leaflet**) y comunicación en tiempo real (**Socket.IO**).
-- Actualmente aprendiendo **TypeScript**, **React**, **Next.js**, **Firebase** y **GitHub Actions**.
+- Experiencia integrando mapas interactivos con **Leaflet** y comunicación en tiempo real con **Socket.IO**.
+- Actualmente estoy aprendiendo **TypeScript**, **React**, **Next.js**, **Firebase** y **GitHub Actions**.
 
 ---
 
-### 🚀 Proyectos Destacados
+### Proyectos Destacados
 
 <table>
   <tr>

@@ -93,7 +93,7 @@ Selección de proyectos publicados con GitHub Pages desde [`JoseMau20/HTML`](htt
 
 **Web, Backend & Bases de Datos**
 
-![Web y Datos](https://skillicons.dev/icons?i=html,css,bootstrap,js,express,mysql,sqlite&theme=dark)
+![Web y Datos](https://skillicons.dev/icons?i=html,css,bootstrap,Nodejs,express,mysql,sqlite&theme=dark)
 
 **Herramientas, Tiempo Real & Despliegue**
 

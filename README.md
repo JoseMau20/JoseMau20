@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1D4ED8,100:06B6D4&height=210&section=header&text=Jos%C3%A9%20Enr%C3%ADquez&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20Web%20%26%20Full-Stack%20%E2%80%A2%20Guatemala&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="José Enríquez — Desarrollador Full-Stack Junior" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1D4ED8,100:06B6D4&height=210&section=header&text=Jos%C3%A9%20Enr%C3%ADquez&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20Full-Stack%20Junior%20%7C%20JavaScript%2C%20Node.js%2C%20C%23%20%26amp%3B%20MySQL&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="José Enríquez — Desarrollador Full-Stack Junior | JavaScript, Node.js, C# & MySQL" />
 
   <a href="https://github.com/JoseMau20">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Desarrollador+Web+%26+Full-Stack;Apps+en+producci%C3%B3n+%E2%80%A2+Web+%E2%80%A2+Tiempo+Real+%E2%80%A2+IA+Local;JavaScript+%E2%80%A2+C%23+%E2%80%A2+Node.js+%E2%80%A2+Express+%E2%80%A2+MySQL" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Desarrollador+Full-Stack+Junior;JavaScript%2C+Node.js%2C+C%23+%26+MySQL;Apps+en+producci%C3%B3n+%E2%80%A2+Web+%E2%80%A2+Tiempo+Real+%E2%80%A2+IA+Local" alt="Typing SVG" />
   </a>
 </div>
 

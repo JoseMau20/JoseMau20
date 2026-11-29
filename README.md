@@ -89,7 +89,7 @@ Selección de proyectos publicados con GitHub Pages desde [`JoseMau20/HTML`](htt
 
 **Lenguajes**
 
-![Lenguajes](https://skillicons.dev/icons?i=nodejs,cs,c,cpp,kotlin&theme=dark,php)
+![Lenguajes](https://skillicons.dev/icons?i=js,cs,c,cpp,kotlin,php&theme=dark)
 
 **Web, Backend & Bases de Datos**
 
@@ -109,7 +109,7 @@ Selección de proyectos publicados con GitHub Pages desde [`JoseMau20/HTML`](htt
 
 <br/>
 
-**🌱 Actualmente aprendiendo**
+**Aprendiendo Actualmente**
 
 ![Aprendiendo](https://skillicons.dev/icons?i=ts,react,nextjs,firebase,githubactions&theme=dark)
 
@@ -121,7 +121,7 @@ Selección de proyectos publicados con GitHub Pages desde [`JoseMau20/HTML`](htt
 
 ---
 
-### 📫 Contacto
+### Contacto
 
 <div align="center">
   <a href="https://github.com/JoseMau20">
